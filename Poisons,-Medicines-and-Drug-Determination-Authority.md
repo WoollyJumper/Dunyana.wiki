@@ -29,18 +29,27 @@ Practitioners of Band 3 MPDs, or above, are subject to practice audits and revie
 
 ## Bands 
 The Bands are: 
-Band 1
-* Domestic or domestic agricultural purposes, Animal remedy, use of Guild Medicine
-Band 2
-* Compounded animal remedy, Shaman prescribed medicine, restricted Guild Medicines 
-Band 3
-* Caution
-Band 4
-* Poison or controlled Medicine/Drug
-Band 5
-* Dangerous Poison, Prohibited Medicine/Drug
-Band 6
-* Substances of such danger to health as to warrant complete prohibition of use, distribution and creation. 
+### Band 1
+* _Domestic or domestic agricultural purposes, Animal remedy, use of Guild Medicine_
+
+### Band 2
+* _Compounded animal remedy, Shaman prescribed medicine, restricted Guild Medicines _
+
+### Band 3
+
+*_ Caution_
+
+### Band 4
+
+* _Poison or controlled Medicine/Drug_
+
+### Band 5
+
+* _Dangerous Poison, Prohibited Medicine/Drug_
+
+### Band 6
+
+* _Substances of such danger to health as to warrant complete prohibition of use, distribution and creation._ 
 
  
 
