@@ -1,6 +1,6 @@
 Spiritual Affairs Regulation Agency
 # Branches of Shamanic Operations
-The Spiritual Affairs Regulation Agency (SARA) comprises of X number of sections. SARA is split into three arms: Scientific, Operations and Administration. They each hold a number of branches  
+The Spiritual Affairs Regulation Agency (SARA) comprises of 49 sections. SARA is split into three arms: Scientific, Operations and Administration. Operations Staff   
 ## Scientific Arm:
 ***
 
@@ -35,22 +35,16 @@ The Spiritual Affairs Regulation Agency (SARA) comprises of X number of sections
 ###Risk Management Plan Evaluation Branch
 * Adverse Events Response
 ### Communications Section 
-Quality and Relief Operations
-
-* Quality Improvements and Reforms
-* National Improvement and Support 
-* Shaman Emergency Services
-## Bio-operation Section
-## H-S Mediation Section
- 
-## Vigilance and Special Investigations 
+### Bio-operation Section
+### H-S Mediation Section
+### Vigilance and Special Investigations 
 * Investigation and enforcement section 
 * Compliance Operations section
 * Signal Investigations
 * Human-Spirit Case Management
 * Deterrence and Vigilance  
 
-#Administration Arm: 
+# Administration Arm: 
 
 ***
 
@@ -68,6 +62,10 @@ Quality and Relief Operations
 ## Internal Resourcing and Administration
 * SongBird Liaison
 * Missions Desk 
+## Quality and Relief Operations
+* Quality Improvements and Reforms
+* National Improvement and Support 
+* Shaman Emergency Services
 ## Spiritual Affairs Services and Improvement Branch
 * Service Billing and Activity Pricing
 * Community and Guild Assistance
