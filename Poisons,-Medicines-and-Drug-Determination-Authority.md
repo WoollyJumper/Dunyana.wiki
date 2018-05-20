@@ -21,11 +21,11 @@ Non-registered practitioners of medicines and poisons Band 2 and above are consi
 ## Lawful practice
 Restrictions of use may apply to Banded Poisons, medicines or substances.  
 Development of new MPD, OR, new uses of pre-existing Banded MPD, are required to be registered. Applications to amend the Banding of a MPD are considered through lodgement of the appropriate form.  Use of this form will ensure that applications are in an acceptable format and will help avoid possible delays in their consideration. 
-For Band 4 MPDs or above, Use in Exceptional Circumstances may be approved on a case-by-case basis.
+For Band 4 MPDs or above, _Use in Exceptional Circumstances_ may be approved on a case-by-case basis.
 
 ## Non-compliant practice
 Band Violation, whereby a registered Practitioner violates conditions of use, operates outside their banding or fails to report, will result in fines, disciplinary action and can be treated as Treason or an Action against Empire. Severity of action is dependent upon the manner of band violation, circumstances and history of previous offences. 
-Practitioners of Band 3 MPDs, or above, are subject to practice audits and reviews. For information on what to supply during an audit or review, kindly refer to the Practitioner’s Handbook.  Band 3 and above Practitioners are mandatory reporters. Mandatory reporting comprises of record keeping of the Sale, Supply, Possession, Use and Disposal of Banded substances. General requirements are outlined in the Practitioners Handbook.  
+Practitioners of Band 3 MPDs, or above, are subject to practice audits and reviews. For information on what to supply during an audit or review, kindly refer to the _Practitioner’s Handbook_.  Band 3 and above Practitioners are mandatory reporters. Mandatory reporting comprises of record keeping of the Sale, Supply, Possession, Use and Disposal of Banded substances. General requirements are outlined in the _Practitioner's Handbook_.  
 
 ## Bands 
 The Bands are: 
