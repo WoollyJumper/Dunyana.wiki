@@ -40,9 +40,10 @@ Operations staff are responsible for the execution of mission objectives as dete
 * Heavy Assist Section
 ###Risk Management Plan Evaluation Branch
 * Adverse Events Response
-### Communications Section 
-### Bio-operation Section
-### H-S Mediation Section
+* Bio-operation Section
+### Communications Branch 
+* Field Communications
+* Regular reporting and communications section
 ### Vigilance and Special Investigations 
 * Investigation and enforcement section 
 * Compliance Operations section
@@ -76,6 +77,7 @@ Operations staff are responsible for the execution of mission objectives as dete
 * Service Billing and Activity Pricing
 * Community and Guild Assistance
 * Service Coordination and Support 
+* H-S Mediation Section
 ### SARA Enterprise Functions Branch   
 * War Operations and Planning 
 * Reporting and Collaboration
