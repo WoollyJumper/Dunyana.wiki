@@ -1,0 +1,67 @@
+Spiritual Affairs Regulation Agency
+# Branches of Shamanic Operations
+The Spiritual Affairs Regulation Agency (SARA) comprises of X number of sections. SARA is split into three arms: Scientific, Operations and Management. They each hold a number of branches  
+## Scientific Arm:
+***
+
+### Evaluation Branch 
+### Devices and Service Quality Branch
+### Registrations & Standards Branch
+* Licensing (R&D)
+* Internal Compliance
+### Shamanic Devices Branch 
+* Biomaterials and Engineering 
+* Business improvements & Support 
+* Inspections
+* Recalls 
+### Laboratories Branch
+* Microbiology
+* Toxicology
+* Pathology /epidemiology 
+* Behavioural studies
+
+## Operations Arm:
+***
+
+### Resource Management Branch 
+* Resource Shortages/ Principal Biologistics Adviser
+* Quality Audits and Assessments 
+* Import and Export 
+* Biocontrol  
+### Shamanic Regulatory Operations Branch 
+* Sensory and Tracking Section
+* Conflict Support Section
+* Heavy Assist Section
+###Risk Management Plan Evaluation Branch
+* Adverse Events Response
+### Communications Section 
+Quality and Relief Operations
+•	 Human-Spirit Case Management
+•	Quality Improvements and Reforms
+•	National Improvement and Support 
+•	Shaman Emergency Services
+•	Shamanic Sections
+Bio-operation Section
+H-S Mediation Section
+Produce Quality Section 
+Vigilance and Special Investigations 
+•	investigation and enforcement section (H-C and S-C) 
+•	Compliance Operations section
+•	Signal Investigations
+Regulatory Practice and Support Dept
+Shamanic Practice and Authorisation Branch
+•	Review and Reporting  
+•	Spiritual Affairs Education 
+•	Shamanic Compliance and Support
+•	Certification 
+Internal Resourcing and Administration
+•	OpsTrack
+Spiritual Affairs Services and Improvement Branch
+•	Service Billing and Activity Pricing
+•	Community and Guild Assistance
+•	Service Coordination and Support 
+Spiritual Affairs Engagement and Planning 
+•	Cross-organisation regulatory collaboration 
+•	War Operations and Planning 
+•	Reporting and Collaboration
+•	Regulatory Guidance and Support 
