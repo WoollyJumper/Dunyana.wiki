@@ -1,9 +1,15 @@
 The Poisons, Medicines and Drug Determination Authority (PMDDA) is responsible for the upkeep, implementation, and enforcement of The Uniform Standard Banding of Medicines and Poisons Code. The Code classifies drugs and poisons into different bands signifying the degree of control mandated to be exercised over their availability to the public.
 
-#Structure
+# Structure
+
+***
+
 The PMDDA is a small agency, and not much is known about it. It's operatives are delegated Hands of the Empire. It is a Sister Agency of SARA, in that it will often utilise SARA resources in monitoring and persecuting breaches to the Code - however Shamans of SARA are too, subject to disciplinary action from PMDDA.  It is not uncommon for Shamans to be investigated by their own colleagues, who have been commandeered by the PMDDA. 
 
-#The Code
+# The Code
+
+***
+
 
 Banding is a classification system that controls how medicines and poisons and drugs are made available to the public. Medicines, poisons and drugs (MPDs) are classified into bands according to the level of regulatory control over the availability of the medicine or poison required to protect public health and safety. Banding is given legal affect through Empire Decree, and published through the PMDDA. 
 
