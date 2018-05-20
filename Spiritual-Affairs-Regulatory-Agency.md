@@ -1,6 +1,9 @@
-Spiritual Affairs Regulation Agency
-# Branches of Shamanic Operations
-The Spiritual Affairs Regulation Agency (SARA) comprises of 49 sections. SARA is split into three arms: Scientific, Operations and Administration. Operations staff are required to be Accredited Practitioners, due to the nature of their work. Scientific and Administrative staff do not have to be accredited, and many do not have affinities. They may hold alternate qualifications from the SARA sister agency; The Poisons, Medicines and Drug Determination Authority.  
+The Spiritual Affairs Regulation Agency (SARA) is the regulatory body for Shamanic goods (including medicines, shamanic devices, affinities, and blood ties) in Danyuan. It is a key strategic resource and is a core component of the Army of Heaven and Earth established under the Dragon. The SARA is responsible for responding to spirit-centric events, conducting assessment and monitoring activities to ensure that Shamanic goods available in Danyuan are of an acceptable standard, and that access to scientific or shamanic advances is in a timely manner.
+
+# Spiritual Affairs Regulation Agency Structure 
+***
+
+SARA comprises of 49 sections. SARA is split into three arms: Scientific, Operations and Administration. Operations staff are required to be Accredited Practitioners, due to the nature of their work. Scientific and Administrative staff do not have to be accredited, and many do not have affinities. They may hold alternate qualifications from the SARA sister agency; The Poisons, Medicines and Drug Determination Authority.  
 
       
 ## Scientific Arm:
@@ -23,6 +26,7 @@ Branches and sections under SARA's Scientific Arm are responsible for the resear
 * Behavioural studies
 
 ## Operations Arm:
+Operations staff are responsible for the execution of mission objectives as determined by the Administration Arm. All Operations personnel are required to hold a Shamanic Accreditation of Practice. 
 ***
 
 ### Resource Management Branch 
@@ -50,29 +54,29 @@ Branches and sections under SARA's Scientific Arm are responsible for the resear
 
 ***
 
-## Regulatory Practice and Support Branch
+### Regulatory Practice and Support Branch
 * Project coordination
 * Cross-organisation regulatory collaboration 
-## Service Quality Branch
+### Service Quality Branch
 * Complaints handling
-## Shamanic Practice and Authorisation Branch
+### Shamanic Practice and Authorisation Branch
 * Review and Reporting  
 * Spiritual Affairs Education 
 * Shamanic Compliance and Support
 * Certification
 * Internal Compliance 
-## Internal Resourcing and Administration
+### Internal Resourcing and Administration
 * SongBird Liaison
 * Missions Desk 
-## Quality and Relief Operations
+### Quality and Relief Operations
 * Quality Improvements and Reforms
 * National Improvement and Support 
 * Shaman Emergency Services
-## Spiritual Affairs Services and Improvement Branch
+### Spiritual Affairs Services and Improvement Branch
 * Service Billing and Activity Pricing
 * Community and Guild Assistance
 * Service Coordination and Support 
-## SARA Enterprise Functions Branch   
+### SARA Enterprise Functions Branch   
 * War Operations and Planning 
 * Reporting and Collaboration
 * Regulatory Guidance and Support
