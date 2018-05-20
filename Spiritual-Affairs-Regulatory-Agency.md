@@ -1,14 +1,14 @@
 Spiritual Affairs Regulation Agency
 # Branches of Shamanic Operations
-The Spiritual Affairs Regulation Agency (SARA) comprises of X number of sections. SARA is split into three arms: Scientific, Operations and Management. They each hold a number of branches  
+The Spiritual Affairs Regulation Agency (SARA) comprises of X number of sections. SARA is split into three arms: Scientific, Operations and Administration. They each hold a number of branches  
 ## Scientific Arm:
 ***
 
 ### Evaluation Branch 
-### Devices and Service Quality Branch
+* Produce Quality Section
+* Medicines efficacy Section
 ### Registrations & Standards Branch
 * Licensing (R&D)
-* Internal Compliance
 ### Shamanic Devices Branch 
 * Biomaterials and Engineering 
 * Business improvements & Support 
@@ -36,32 +36,44 @@ The Spiritual Affairs Regulation Agency (SARA) comprises of X number of sections
 * Adverse Events Response
 ### Communications Section 
 Quality and Relief Operations
-•	 Human-Spirit Case Management
-•	Quality Improvements and Reforms
-•	National Improvement and Support 
-•	Shaman Emergency Services
-•	Shamanic Sections
-Bio-operation Section
-H-S Mediation Section
-Produce Quality Section 
-Vigilance and Special Investigations 
-•	investigation and enforcement section (H-C and S-C) 
-•	Compliance Operations section
-•	Signal Investigations
-Regulatory Practice and Support Dept
-Shamanic Practice and Authorisation Branch
-•	Review and Reporting  
-•	Spiritual Affairs Education 
-•	Shamanic Compliance and Support
-•	Certification 
-Internal Resourcing and Administration
-•	OpsTrack
-Spiritual Affairs Services and Improvement Branch
-•	Service Billing and Activity Pricing
-•	Community and Guild Assistance
-•	Service Coordination and Support 
-Spiritual Affairs Engagement and Planning 
-•	Cross-organisation regulatory collaboration 
-•	War Operations and Planning 
-•	Reporting and Collaboration
-•	Regulatory Guidance and Support 
+
+* Quality Improvements and Reforms
+* National Improvement and Support 
+* Shaman Emergency Services
+## Bio-operation Section
+## H-S Mediation Section
+ 
+## Vigilance and Special Investigations 
+* Investigation and enforcement section 
+* Compliance Operations section
+* Signal Investigations
+* Human-Spirit Case Management
+* Deterrence and Vigilance  
+
+#Administration Arm: 
+
+***
+
+## Regulatory Practice and Support Branch
+* Project coordination
+* Cross-organisation regulatory collaboration 
+## Service Quality Branch
+* Complaints handling
+## Shamanic Practice and Authorisation Branch
+* Review and Reporting  
+* Spiritual Affairs Education 
+* Shamanic Compliance and Support
+* Certification
+* Internal Compliance 
+## Internal Resourcing and Administration
+* SongBird Liaison
+* Missions Desk 
+## Spiritual Affairs Services and Improvement Branch
+* Service Billing and Activity Pricing
+* Community and Guild Assistance
+* Service Coordination and Support 
+## SARA Enterprise Functions Branch   
+* War Operations and Planning 
+* Reporting and Collaboration
+* Regulatory Guidance and Support
+* Tithes and Service Guidance Section  
