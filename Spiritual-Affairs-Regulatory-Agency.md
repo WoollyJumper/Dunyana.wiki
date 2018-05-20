@@ -1,9 +1,11 @@
 Spiritual Affairs Regulation Agency
 # Branches of Shamanic Operations
-The Spiritual Affairs Regulation Agency (SARA) comprises of 49 sections. SARA is split into three arms: Scientific, Operations and Administration. Operations Staff   
-## Scientific Arm:
-***
+The Spiritual Affairs Regulation Agency (SARA) comprises of 49 sections. SARA is split into three arms: Scientific, Operations and Administration. Operations staff are required to be Accredited Practitioners, due to the nature of their work. Scientific and Administrative staff do not have to be accredited, and many do not have affinities. They may hold alternate qualifications from the SARA sister agency; The Poisons, Medicines and Drug Determination Authority.  
 
+      
+## Scientific Arm:
+Branches and sections under SARA's Scientific Arm are responsible for the research, development, testing and field application of Shamanic substances, devices and treatments. SARA's main campus, located in the Awodi capital Sawouda, boasts the most comprehensive scientific facilities in the principalities. Most Scientific activity occurs within the main campus, however there are a number of rural laboratories situated in various principalities.   
+***
 ### Evaluation Branch 
 * Produce Quality Section
 * Medicines efficacy Section
